@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Connection bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/ipField"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:background="@drawable/field_bg"
+                android:hint="@string/ip_hint"
+                android:imeOptions="actionDone"
+                android:inputType="text"
+                android:digits="0123456789."
+                android:paddingHorizontal="14dp"
+                android:singleLine="true"
+                android:textColor="@color/text"
+                android:textColorHint="@color/muted"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/connectBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/key_bg"
+                android:backgroundTint="@color/accent"
+                android:paddingHorizontal="18dp"
+                android:stateListAnimator="@null"
+                android:text="@string/connect"
+                android:textAllCaps="false"
+                android:textColor="#111111"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/statusDot"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/dot"
+                android:backgroundTint="@color/muted" />
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:text="Not connected"
+                android:textColor="@color/muted"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/helpBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="6dp"
+                android:text="Setup help"
+                android:textColor="@color/accent"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/helpText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/field_bg"
+            android:lineSpacingExtra="3dp"
+            android:padding="14dp"
+            android:text="@string/help_text"
+            android:textColor="@color/muted"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <!-- Top row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnPower" style="@style/Key" android:text="⏻  Sleep" />
+            <Button android:id="@+id/btnSettings" style="@style/Key" android:text="⚙  Settings" />
+            <Button android:id="@+id/btnKeyboard" style="@style/Key" android:text="⌨  Type" />
+        </LinearLayout>
+
+        <!-- D-pad -->
+        <FrameLayout
+            android:layout_width="264dp"
+            android:layout_height="264dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/ring_bg">
+
+            <Button android:id="@+id/btnUp" style="@style/Arrow"
+                android:layout_gravity="top|center_horizontal" android:layout_marginTop="6dp"
+                android:text="▲" />
+            <Button android:id="@+id/btnDown" style="@style/Arrow"
+                android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="6dp"
+                android:text="▼" />
+            <Button android:id="@+id/btnLeft" style="@style/Arrow"
+                android:layout_gravity="start|center_vertical" android:layout_marginStart="6dp"
+                android:text="◀" />
+            <Button android:id="@+id/btnRight" style="@style/Arrow"
+                android:layout_gravity="end|center_vertical" android:layout_marginEnd="6dp"
+                android:text="▶" />
+            <Button
+                android:id="@+id/btnOk"
+                android:layout_width="104dp"
+                android:layout_height="104dp"
+                android:layout_gravity="center"
+                android:background="@drawable/ok_bg"
+                android:stateListAnimator="@null"
+                android:text="OK"
+                android:textColor="#111111"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <!-- Nav row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnBack" style="@style/Key" android:text="↩  Back" />
+            <Button android:id="@+id/btnHome" style="@style/Key" android:text="⌂  Home" />
+            <Button android:id="@+id/btnMenu" style="@style/Key" android:text="≡  Menu" />
+        </LinearLayout>
+
+        <!-- Media row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnRew" style="@style/Key" android:text="◀◀" />
+            <Button android:id="@+id/btnPlay" style="@style/Key" android:text="▶ ❚❚" />
+            <Button android:id="@+id/btnFf" style="@style/Key" android:text="▶▶" />
+        </LinearLayout>
+
+        <!-- Volume row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnVolDown" style="@style/Key" android:text="Vol −" />
+            <Button android:id="@+id/btnMute" style="@style/Key" android:text="Mute" />
+            <Button android:id="@+id/btnVolUp" style="@style/Key" android:text="Vol +" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Long-press Sleep to wake the TV · hold arrows or volume to repeat"
+            android:textColor="@color/muted"
+            android:textSize="11sp" />
+    </LinearLayout>
+</ScrollView>

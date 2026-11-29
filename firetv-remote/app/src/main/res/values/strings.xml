@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fire Remote</string>
+    <string name="ip_hint">Fire TV IP, e.g. 192.168.1.23</string>
+    <string name="connect">Connect</string>
+    <string name="help_text">One-time setup on the Fire TV:\n1. Settings → My Fire TV → About → click the device name 7 times to unlock Developer options.\n2. Settings → My Fire TV → Developer options → turn ON \"ADB debugging\".\n3. Find the IP: Settings → My Fire TV → About → Network.\n4. Enter the IP above and tap Connect. On the TV, tick \"Always allow from this computer\" and press OK.\nPhone and Fire TV must be on the same Wi‑Fi.</string>
+</resources>

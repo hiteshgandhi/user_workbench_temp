@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- remote body -->
+    <path
+        android:fillColor="#1A1D24"
+        android:pathData="M42,26 L66,26 Q72,26 72,32 L72,82 Q72,88 66,88 L42,88 Q36,88 36,82 L36,32 Q36,26 42,26 Z" />
+    <!-- d-pad ring -->
+    <path
+        android:fillColor="#2A2F3A"
+        android:pathData="M54,36 A12,12 0 1,1 53.99,36 Z" />
+    <!-- ok button -->
+    <path
+        android:fillColor="#FF9900"
+        android:pathData="M54,43 A5,5 0 1,1 53.99,43 Z" />
+    <!-- buttons -->
+    <path android:fillColor="#8A90A0" android:pathData="M44,66 h6 v4 h-6 z M58,66 h6 v4 h-6 z M44,75 h6 v4 h-6 z M58,75 h6 v4 h-6 z" />
+</vector>
